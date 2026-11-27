@@ -1,0 +1,8 @@
+[
+	{
+		"id": "news-2026-11-27-hello",
+		"date": "2026-11-27",
+		"title": "News from the deep",
+		"body": "This mail came from the Forgefall news feed online. Every mail added to news/mails.json in the GitHub repo reaches every player's mailbox the next time they open the main menu."
+	}
+]
