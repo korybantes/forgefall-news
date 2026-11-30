@@ -7,6 +7,13 @@
                         "sha256":  "1370d557dc179c2f1d41bbc0bfa5974c84ee49a6bba24d8984c0e0614aa71780",
                         "size":  36338092,
                         "notes":  "Five dungeons: new Forge Depths and Abyss with their own Wardens; beat the fifth Warden to win the run. Enemies now scale by floor and dungeon only, so your build decides the fight. Alchemist and Monk 3D models."
+                    },
+                    {
+                        "version":  "0.6.2",
+                        "url":  "https://github.com/korybantes/forgefall-news/releases/download/v0.6.2/patch_0.6.2.pck",
+                        "sha256":  "7abdabaa65c72c6f7a24afc694a1f3efe5d15e4a72ca61282fec5f1ad7797ab7",
+                        "size":  34463552,
+                        "notes":  "Rogue joins the 3D heroes. The run screen\u0027s hero now stands on a stage above the health bar: he lunges, flinches, dodges and falls with the fight, and his head follows your cursor."
                     }
                 ]
 }
