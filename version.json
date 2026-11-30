@@ -1,6 +1,12 @@
 ﻿{
     "base":  "0.6.0",
     "patches":  [
-
+                    {
+                        "version":  "0.6.1",
+                        "url":  "https://github.com/korybantes/forgefall-news/releases/download/v0.6.1/patch_0.6.1.pck",
+                        "sha256":  "1370d557dc179c2f1d41bbc0bfa5974c84ee49a6bba24d8984c0e0614aa71780",
+                        "size":  36338092,
+                        "notes":  "Five dungeons: new Forge Depths and Abyss with their own Wardens; beat the fifth Warden to win the run. Enemies now scale by floor and dungeon only, so your build decides the fight. Alchemist and Monk 3D models."
+                    }
                 ]
 }
