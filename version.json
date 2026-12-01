@@ -14,6 +14,13 @@
                         "sha256":  "7abdabaa65c72c6f7a24afc694a1f3efe5d15e4a72ca61282fec5f1ad7797ab7",
                         "size":  34463552,
                         "notes":  "Rogue joins the 3D heroes. The run screen\u0027s hero now stands on a stage above the health bar: he lunges, flinches, dodges and falls with the fight, and his head follows your cursor."
+                    },
+                    {
+                        "version":  "0.6.3",
+                        "url":  "https://github.com/korybantes/forgefall-news/releases/download/v0.6.3/patch_0.6.3.pck",
+                        "sha256":  "50da70081c838e040c17664c6ce48acfd6108b193d162bf44ed281608a2e148b",
+                        "size":  15656556,
+                        "notes":  "The Mage joins the 3D heroes, ruby staff in hand: its orb burns beside him and blazes when he wins."
                     }
                 ]
 }
