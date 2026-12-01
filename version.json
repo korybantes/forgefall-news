@@ -21,6 +21,13 @@
                         "sha256":  "50da70081c838e040c17664c6ce48acfd6108b193d162bf44ed281608a2e148b",
                         "size":  15656556,
                         "notes":  "The Mage joins the 3D heroes, ruby staff in hand: its orb burns beside him and blazes when he wins."
+                    },
+                    {
+                        "version":  "0.6.4",
+                        "url":  "https://github.com/korybantes/forgefall-news/releases/download/v0.6.4/patch_0.6.4.pck",
+                        "sha256":  "004080c8f56a32aae5c55da8dc8d88e4baf7a3f367df8f20c54e7c36ac48f8bd",
+                        "size":  6903696,
+                        "notes":  "Shrine pacts now cost max HP for the rest of the run. Loot shows each piece\u0027s shape and rarity like your pack. The Rogue holds his twin daggers and moves in a ready stance."
                     }
                 ]
 }
