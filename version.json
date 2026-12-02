@@ -28,6 +28,13 @@
                         "sha256":  "004080c8f56a32aae5c55da8dc8d88e4baf7a3f367df8f20c54e7c36ac48f8bd",
                         "size":  6903696,
                         "notes":  "Shrine pacts now cost max HP for the rest of the run. Loot shows each piece\u0027s shape and rarity like your pack. The Rogue holds his twin daggers and moves in a ready stance."
+                    },
+                    {
+                        "version":  "0.6.5",
+                        "url":  "https://github.com/korybantes/forgefall-news/releases/download/v0.6.5/patch_0.6.5.pck",
+                        "sha256":  "37a50dc7edc34d58be36bb5110888e74c518f9c7c943cf7d82bf041a3038959c",
+                        "size":  20131960,
+                        "notes":  "The Archer gets a 3D model: bow in hand, an idle stance, a victory pose, and stage reactions on the run screen."
                     }
                 ]
 }
