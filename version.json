@@ -35,6 +35,13 @@
                         "sha256":  "37a50dc7edc34d58be36bb5110888e74c518f9c7c943cf7d82bf041a3038959c",
                         "size":  20131960,
                         "notes":  "The Archer gets a 3D model: bow in hand, an idle stance, a victory pose, and stage reactions on the run screen."
+                    },
+                    {
+                        "version":  "0.7.0",
+                        "url":  "https://github.com/korybantes/forgefall-news/releases/download/v0.7.0/patch_0.7.0.pck",
+                        "sha256":  "f547021d92191d706b1266cce07f4da14884cb0c7c58b0ea637a523098683d2e",
+                        "size":  468192,
+                        "notes":  "Every hero now has a signature skill that fires on its own in fights. Nine named item sets pay a bonus once complete. Records has a new HISTORY tab with every finished run and its final pack."
                     }
                 ]
 }
